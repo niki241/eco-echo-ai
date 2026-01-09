@@ -1,0 +1,7 @@
+{
+  "name": "EcoEcho AI Dashboard",
+  "description": "A high-fidelity environmental monitoring dashboard using AI to detect forest threats and generate impact reports.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
